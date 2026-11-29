@@ -46,8 +46,6 @@ body {
   text-transform: uppercase;
 }
 
-.eyebrow-secondary { margin-top: 16px; }
-
 h1 {
   margin: 0;
   color: var(--green);
@@ -109,14 +107,17 @@ h1 {
 .card::before {
   content: "";
   position: absolute;
-  z-index: -1;
+  z-index: 0;
   inset: 0;
-  background: linear-gradient(135deg, rgba(32, 28, 23, 0.58), rgba(32, 28, 23, 0.25));
+  pointer-events: none;
+  background: linear-gradient(135deg, rgba(32, 28, 23, 0.34), rgba(32, 28, 23, 0.12));
   transition: background 160ms ease;
 }
 
+.card > span { position: relative; z-index: 1; }
+
 .card:hover::before {
-  background: linear-gradient(135deg, rgba(32, 28, 23, 0.48), rgba(32, 28, 23, 0.18));
+  background: linear-gradient(135deg, rgba(32, 28, 23, 0.24), rgba(32, 28, 23, 0.08));
 }
 
 .card:nth-child(3n + 1):hover { border-color: var(--green); }
@@ -125,8 +126,8 @@ h1 {
 .card:hover { transform: translate(-2px, -2px); box-shadow: 5px 5px 0 rgba(89, 107, 77, 0.16); }
 .card:focus-visible, .contact a:focus-visible { outline: 3px solid var(--rust); outline-offset: 3px; }
 
-.card-journalism { background-image: url("journalism.png"); }
-.card-illustration { background-image: url("illustration.png"); }
+.card-journalism { background-image: url("/journalism.png"); }
+.card-illustration { background-image: url("/illustration.png"); }
 .card-pottery {
   color: var(--ink);
   background:
@@ -135,15 +136,15 @@ h1 {
   text-shadow: none;
 }
 .card-pottery::before { background: none; }
-.card-ozagnews { background-image: url("ozagnews.png"); }
-.card-seismic { background-image: url("rrfm2026.jpeg"); background-position: center 38%; }
+.card-ozagnews { background-image: url("/ozagnews.png"); }
+.card-seismic { background-image: url("/rrfm2026.jpeg"); background-position: center 38%; }
 .card-livinglands {
   background:
     linear-gradient(135deg, rgba(89, 107, 77, 0.88), rgba(118, 86, 106, 0.72)),
     var(--green);
 }
 .card-livinglands::before { background: none; }
-.card-resume { grid-column: 1 / -1; min-height: 92px; background-image: url("resume.png"); background-position: center 42%; }
+.card-resume { grid-column: 1 / -1; min-height: 92px; background-image: url("/resume.png"); background-position: center 42%; }
 
 .contact {
   margin-top: 34px;
