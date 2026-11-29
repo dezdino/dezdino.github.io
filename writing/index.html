@@ -42,7 +42,10 @@ categories:
 
     <div class="category-archive">
       {% for category in page.categories %}
-        {% assign category_posts = site.categories[category.slug] | sort: 'date' | reverse %}
+        {% assign category_posts = "" | split: "," %}
+        {% if site.categories[category.slug] %}
+          {% assign category_posts = site.categories[category.slug] | sort: 'date' | reverse %}
+        {% endif %}
         <section class="category-section" id="{{ category.slug }}" aria-labelledby="heading-{{ category.slug }}">
           <div class="category-heading">
             <h2 id="heading-{{ category.slug }}">{{ category.title }}</h2>
