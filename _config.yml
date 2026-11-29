@@ -2,6 +2,7 @@ title: Dez Dino
 url: https://dezdino.github.io
 markdown: kramdown
 permalink: /writing/:title/
+future: true
 
 plugins:
   - jekyll-feed
