@@ -1,1 +1,53 @@
-.category-heading h2 { margin: 0; color: var(--green); font-family: "Trebuchet MS", sans-serif; font-size: clamp(1.4rem, 3vw, 2rem); line-height: 1.2; }
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght,wght@0,300..700;1,300..700&family=IM+Fell+English:ital@0;1&display=swap');
+
+:root {
+  --heading-font: "Josefin Sans", "Trebuchet MS", sans-serif;
+  --accent-display-font: "IM Fell English", Georgia, serif;
+}
+
+h1,
+.category-heading h2,
+.article-card h3,
+.article-body h2,
+.article-body h3,
+.work-grid .card {
+  font-family: var(--heading-font);
+}
+
+h1 {
+  font-size: clamp(3.2rem, 7vw, 6rem);
+  letter-spacing: -0.04em;
+}
+
+.aka {
+  font-family: var(--accent-display-font);
+  font-size: clamp(1.45rem, 2.5vw, 2.05rem);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+.category-heading h2 {
+  font-size: clamp(1.35rem, 2.6vw, 1.85rem);
+  letter-spacing: -0.02em;
+}
+
+.article-card h3 {
+  font-size: 1.12rem;
+  letter-spacing: -0.01em;
+}
+
+.article-page h1,
+.writing-page h1 {
+  font-family: var(--heading-font);
+}
+
+.article-header .eyebrow,
+.category-nav a,
+.category-nav-label,
+.article-meta,
+.article-count,
+.writing-back,
+.back-to-archive,
+.writing-footer a {
+  font-family: var(--heading-font);
+}
