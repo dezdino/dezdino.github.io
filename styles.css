@@ -46,6 +46,8 @@ body {
   text-transform: uppercase;
 }
 
+.eyebrow-secondary { margin-top: 16px; }
+
 h1 {
   margin: 0;
   color: var(--green);
@@ -78,29 +80,70 @@ h1 {
 }
 
 .card {
-  min-height: 82px;
-  padding: 14px 16px;
+  position: relative;
+  isolation: isolate;
+  min-height: 118px;
+  padding: 16px 18px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  color: var(--ink);
-  background: rgba(255, 252, 239, 0.42);
-  border: 1.5px solid var(--line);
+  overflow: hidden;
+  color: #fffdf4;
+  background-color: var(--green);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  border: 1.5px solid rgba(52, 47, 40, 0.55);
   border-radius: 3px;
   box-shadow: 3px 3px 0 rgba(89, 107, 77, 0.12);
   font-family: "Trebuchet MS", sans-serif;
+  font-size: 1.02rem;
   font-weight: 800;
   line-height: 1.25;
   text-decoration: none;
+  text-shadow: 0 1px 3px rgba(20, 18, 15, 0.85);
   transition: 160ms ease;
 }
 
-.card:nth-child(3n + 1):hover { border-color: var(--green); background: rgba(89, 107, 77, 0.10); }
-.card:nth-child(3n + 2):hover { border-color: var(--rust); background: rgba(154, 99, 68, 0.10); }
-.card:nth-child(3n):hover { border-color: var(--plum); background: rgba(118, 86, 106, 0.10); }
+.card::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(32, 28, 23, 0.58), rgba(32, 28, 23, 0.25));
+  transition: background 160ms ease;
+}
+
+.card:hover::before {
+  background: linear-gradient(135deg, rgba(32, 28, 23, 0.48), rgba(32, 28, 23, 0.18));
+}
+
+.card:nth-child(3n + 1):hover { border-color: var(--green); }
+.card:nth-child(3n + 2):hover { border-color: var(--rust); }
+.card:nth-child(3n):hover { border-color: var(--plum); }
 .card:hover { transform: translate(-2px, -2px); box-shadow: 5px 5px 0 rgba(89, 107, 77, 0.16); }
 .card:focus-visible, .contact a:focus-visible { outline: 3px solid var(--rust); outline-offset: 3px; }
+
+.card-journalism { background-image: url("journalism.png"); }
+.card-illustration { background-image: url("illustration.png"); }
+.card-pottery {
+  color: var(--ink);
+  background:
+    linear-gradient(135deg, rgba(255, 252, 239, 0.92), rgba(239, 232, 213, 0.82)),
+    var(--paper);
+  text-shadow: none;
+}
+.card-pottery::before { background: none; }
+.card-ozagnews { background-image: url("ozagnews.png"); }
+.card-seismic { background-image: url("rrfm2026.jpeg"); background-position: center 38%; }
+.card-livinglands {
+  background:
+    linear-gradient(135deg, rgba(89, 107, 77, 0.88), rgba(118, 86, 106, 0.72)),
+    var(--green);
+}
+.card-livinglands::before { background: none; }
+.card-resume { grid-column: 1 / -1; min-height: 92px; background-image: url("resume.png"); background-position: center 42%; }
 
 .contact {
   margin-top: 34px;
@@ -159,5 +202,6 @@ h1 {
   .page-shell { width: min(100% - 24px, 660px); }
   h1 { font-size: clamp(3.4rem, 18vw, 5rem); }
   .work-grid { grid-template-columns: 1fr; }
-  .card { min-height: 68px; }
+  .card { min-height: 108px; }
+  .card-resume { grid-column: auto; }
 }
