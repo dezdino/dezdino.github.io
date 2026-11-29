@@ -1,0 +1,14 @@
+title: Dez Dino
+url: https://dezdino.github.io
+markdown: kramdown
+permalink: /writing/:title/
+
+plugins:
+  - jekyll-feed
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: article

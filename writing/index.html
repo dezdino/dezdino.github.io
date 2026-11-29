@@ -1,0 +1,74 @@
+---
+layout: null
+title: Writing & Journalism · Dez Dino
+permalink: /writing/
+categories:
+  - slug: foraging-herbalism
+    title: Foraging & Herbalism
+  - slug: homesteading-natural-building
+    title: Homesteading & Natural Building
+  - slug: permaculture-gardening
+    title: Permaculture & Gardening
+  - slug: diy-crafts
+    title: DIY & Crafts
+  - slug: community-resilience
+    title: Community Resilience
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Selected journalism and writing by Dez Dino, organized by topic.">
+  <title>{{ page.title }}</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/writing/writing.css">
+</head>
+<body>
+  <main class="writing-page">
+    <header class="writing-header">
+      <a class="writing-back" href="/">← Dez Dino</a>
+      <p class="eyebrow">Selected work · Journalism &amp; writing</p>
+      <h1>Writing</h1>
+      <p class="writing-lede">Reporting, stories, and practical knowledge rooted in land, skill-sharing, and community.</p>
+    </header>
+
+    <nav class="category-nav" aria-label="Article categories">
+      <span class="category-nav-label">Browse by topic</span>
+      {% for category in page.categories %}
+        <a href="#{{ category.slug }}">{{ category.title }}</a>
+      {% endfor %}
+    </nav>
+
+    <div class="category-archive">
+      {% for category in page.categories %}
+        {% assign category_posts = site.categories[category.slug] | sort: 'date' | reverse %}
+        <section class="category-section" id="{{ category.slug }}" aria-labelledby="heading-{{ category.slug }}">
+          <div class="category-heading">
+            <h2 id="heading-{{ category.slug }}">{{ category.title }}</h2>
+            <span class="article-count">{{ category_posts.size }} {% if category_posts.size == 1 %}article{% else %}articles{% endif %}</span>
+          </div>
+          {% if category_posts.size > 0 %}
+            <div class="article-list">
+              {% for post in category_posts %}
+                <article class="article-card">
+                  <p class="article-meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>{% if post.publication %}<span> · </span><span>{{ post.publication }}</span>{% endif %}</p>
+                  <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+                  {% if post.excerpt %}<p>{{ post.excerpt | strip_html | strip }}</p>{% endif %}
+                </article>
+              {% endfor %}
+            </div>
+          {% else %}
+            <p class="empty-category">Articles in this category will appear here.</p>
+          {% endif %}
+        </section>
+      {% endfor %}
+    </div>
+
+    <footer class="writing-footer">
+      <a href="/">← Back to Dez Dino’s homepage</a>
+      <a href="mailto:dezdino@protonmail.com">Contact about writing</a>
+    </footer>
+  </main>
+</body>
+</html>
