@@ -144,7 +144,7 @@ h1 {
   background: linear-gradient(135deg, rgba(89, 107, 77, 0.88), rgba(118, 86, 106, 0.72)), var(--green);
 }
 .card-livinglands::before { background: none; }
-.card-resume { grid-column: 1 / -1; min-height: 92px; }
+.card-resume { grid-column: auto; min-height: 118px; }
 .card-resume .card-image { object-position: center 42%; }
 
 .contact {
@@ -205,5 +205,5 @@ h1 {
   h1 { font-size: clamp(3.4rem, 18vw, 5rem); }
   .work-grid { grid-template-columns: 1fr; }
   .card { min-height: 108px; }
-  .card-resume { grid-column: auto; }
+  .card-resume { grid-column: auto; min-height: 108px; }
 }
