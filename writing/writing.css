@@ -38,7 +38,10 @@ h1 {
 }
 
 .article-page h1,
-.writing-page h1 {
+.article-card h3,
+.category-heading h2,
+.article-body h2,
+.article-body h3 {
   font-family: var(--heading-font);
 }
 
@@ -80,9 +83,10 @@ h1 {
 .writing-page h1 {
   margin: 0;
   color: var(--ink);
+  font-family: "Trebuchet MS", sans-serif;
   font-size: clamp(3.6rem, 10vw, 7rem);
-  line-height: .9;
-  letter-spacing: -.02em;
+  line-height: .94;
+  letter-spacing: -.065em;
   transform: rotate(-1deg);
 }
 
