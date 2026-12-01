@@ -21,14 +21,12 @@
 .art-card-cover a { min-height: 250px; }
 .art-card-cover img { max-height: 280px; }
 .art-grid-botanical { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.art-grid-botanical .art-card a { min-height: 190px; }
-.art-grid-botanical .art-card img { max-height: 260px; }
-.art-grid-advertising { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.art-card-advertisement a { min-height: 260px; }
-.art-card-advertisement img { max-height: 520px; }
+.art-grid-botanical .art-card a, .art-card-advertisement a { min-height: 190px; }
+.art-grid-botanical .art-card img, .art-card-advertisement img { max-height: 260px; }
+.art-grid-advertising { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .illustration-footer { display: flex; justify-content: space-between; gap: 16px; margin-top: 30px; padding-top: 18px; border-top: 1px solid var(--line); font-size: .85rem; }
 .illustration-page a:focus-visible { outline: 3px solid var(--rust); outline-offset: 4px; }
 @media (max-width: 1000px) { .art-grid-covers { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-@media (max-width: 820px) { .art-grid-botanical { grid-template-columns: repeat(3, minmax(0, 1fr)); } .art-grid-covers { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-@media (max-width: 620px) { .illustration-page { width: min(100% - 28px, 1180px); padding-top: 20px; } .illustration-header .eyebrow { margin-top: 34px; } .art-grid, .art-grid-botanical, .art-grid-advertising, .art-grid-covers { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .art-card { padding: 9px; } .art-card a, .art-grid-botanical .art-card a { min-height: 160px; } .art-card-cover a { min-height: 210px; } .art-card-cover img { max-height: 220px; } .art-card figcaption { font-size: 1rem; } .illustration-footer { flex-direction: column; } }
+@media (max-width: 820px) { .art-grid-botanical { grid-template-columns: repeat(3, minmax(0, 1fr)); } .art-grid-covers { grid-template-columns: repeat(3, minmax(0, 1fr)); } .art-grid-advertising { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 620px) { .illustration-page { width: min(100% - 28px, 1180px); padding-top: 20px; } .illustration-header .eyebrow { margin-top: 34px; } .art-grid, .art-grid-botanical, .art-grid-advertising, .art-grid-covers { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .art-card { padding: 9px; } .art-card a, .art-grid-botanical .art-card a, .art-card-advertisement a { min-height: 160px; } .art-card-cover a { min-height: 210px; } .art-card-cover img { max-height: 220px; } .art-card figcaption { font-size: 1rem; } .illustration-footer { flex-direction: column; } }
 @media (max-width: 380px) { .art-grid, .art-grid-botanical, .art-grid-advertising, .art-grid-covers { grid-template-columns: 1fr; } .art-card-cover a { min-height: 320px; } }
