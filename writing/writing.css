@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght,wght@0,300..700;1,300..700&family=IM+Fell+English:ital@0;1&display=swap');
 
 :root {
-  --heading-font: "Josefin Sans", "Trebuchet MS", sans-serif;
+  --heading-font: "IM Fell English", Georgia, serif;
   --accent-display-font: "IM Fell English", Georgia, serif;
   scroll-behavior: smooth;
 }
@@ -17,7 +17,7 @@ h1,
 
 h1 {
   font-size: clamp(3.2rem, 7vw, 6rem);
-  letter-spacing: -0.04em;
+  letter-spacing: -0.02em;
 }
 
 .aka {
@@ -29,12 +29,12 @@ h1 {
 
 .category-heading h2 {
   font-size: clamp(1.35rem, 2.6vw, 1.85rem);
-  letter-spacing: -0.02em;
+  letter-spacing: 0;
 }
 
 .article-card h3 {
   font-size: 1.12rem;
-  letter-spacing: -0.01em;
+  letter-spacing: 0;
 }
 
 .article-page h1,
@@ -79,10 +79,10 @@ h1 {
 
 .writing-page h1 {
   margin: 0;
-  color: var(--green);
+  color: var(--ink);
   font-size: clamp(3.6rem, 10vw, 7rem);
   line-height: .9;
-  letter-spacing: -.06em;
+  letter-spacing: -.02em;
   transform: rotate(-1deg);
 }
 
@@ -232,6 +232,7 @@ h1 {
 }
 
 .article-page h1 {
+  color: var(--ink);
   font-size: clamp(2.5rem, 7vw, 5rem);
   line-height: 1.02;
   transform: none;
@@ -258,7 +259,7 @@ h1 {
 
 .article-body h2,
 .article-body h3 {
-  color: var(--rust);
+  color: var(--green);
   line-height: 1.2;
 }
 
