@@ -186,6 +186,10 @@ h1 {
   break-inside: avoid;
   overflow: hidden;
   text-decoration: none;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
 }
 
 .selected-art-feature img,
@@ -193,6 +197,9 @@ h1 {
   display: block;
   width: 100%;
   height: auto;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
   transition: opacity 180ms ease;
 }
 
