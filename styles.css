@@ -169,81 +169,41 @@ h1 {
 }
 
 .selected-art {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px;
-  align-self: center;
   min-width: 0;
+  align-self: center;
+}
+
+.selected-art-grid {
+  columns: 2;
+  column-gap: 16px;
 }
 
 .selected-art-feature,
 .selected-art-small {
   display: block;
-  position: relative;
-  min-width: 0;
-  aspect-ratio: 4 / 3;
+  width: 100%;
+  margin: 0 0 16px;
+  break-inside: avoid;
   overflow: hidden;
-  color: #fffdf4;
-  background: rgba(255, 252, 239, 0.55);
-  border: 1px solid var(--line);
-  box-shadow: 5px 5px 0 rgba(89, 107, 77, 0.12);
   text-decoration: none;
-}
-
-.selected-art-feature {
-  height: auto;
-  margin: 0;
 }
 
 .selected-art-feature img,
 .selected-art-small img {
   display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 180ms ease;
-}
-
-.selected-art-feature::after,
-.selected-art-small::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  background: linear-gradient(180deg, transparent 48%, rgba(32, 28, 23, 0.68));
+  height: auto;
+  transition: opacity 180ms ease;
 }
 
 .selected-art-feature:hover img,
 .selected-art-small:hover img {
-  transform: scale(1.025);
-}
-
-.selected-art-grid {
-  display: contents;
-}
-
-.selected-art-small {
-  height: auto;
-}
-
-.selected-art-label {
-  position: absolute;
-  z-index: 2;
-  left: 10px;
-  right: 10px;
-  bottom: 8px;
-  font-family: "Josefin Sans", "Trebuchet MS", sans-serif;
-  font-size: 0.76rem;
-  font-weight: 800;
-  line-height: 1.25;
-  text-shadow: 0 1px 3px rgba(20, 18, 15, 0.9);
+  opacity: .88;
 }
 
 .selected-art-link {
-  grid-column: 1 / -1;
   display: inline-block;
-  justify-self: start;
-  margin-top: 2px;
+  margin-top: 12px;
   color: var(--green);
   font-family: "Josefin Sans", "Trebuchet MS", sans-serif;
   font-size: 0.86rem;
@@ -268,6 +228,6 @@ h1 {
   .work-grid { grid-template-columns: 1fr; }
   .card { min-height: 108px; }
   .card-resume { grid-column: auto; min-height: 108px; }
-  .selected-art { gap: 10px; }
-  .selected-art-label { left: 8px; right: 8px; bottom: 6px; font-size: .68rem; }
+  .selected-art-grid { column-gap: 10px; }
+  .selected-art-feature, .selected-art-small { margin-bottom: 10px; }
 }
