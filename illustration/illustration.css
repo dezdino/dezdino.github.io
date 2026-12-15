@@ -3,7 +3,7 @@
 .illustration-back, .illustration-footer a { color: var(--green); font-family: "Trebuchet MS", sans-serif; font-size: .9rem; font-weight: 700; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 .illustration-header .eyebrow { margin-top: 42px; }
 .illustration-page h1 { margin: 0; color: var(--green); font-family: "Trebuchet MS", sans-serif; font-size: clamp(3.2rem, 8vw, 6.2rem); line-height: .94; letter-spacing: -.06em; transform: rotate(-1deg); }
-.illustration-lede { max-width: 720px; margin: 22px 0 0; color: var(--plum); font-size: clamp(1.2rem, 2.8vw, 1.65rem); line-height: 1.45; }
+.illustration-lede { max-width: 720px; margin: 22px 0 0; color: var(--plum); font-size: clamp(1.05rem, 2.2vw, 1.25rem); line-height: 1.45; }
 .portfolio-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; padding: 22px 0; border-bottom: 1px solid var(--line); }
 .portfolio-nav-label { margin-right: 4px; color: var(--green); font-family: "Trebuchet MS", sans-serif; font-size: .82rem; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; }
 .portfolio-nav a { padding: 6px 10px; color: var(--ink); background: rgba(255,252,239,.5); border: 1px solid var(--line); font-family: "Trebuchet MS", sans-serif; font-size: .86rem; font-weight: 700; text-decoration: none; }
